@@ -3,7 +3,7 @@
 > ## Gesprek met Koop
 Ik had met docent (Koop) bespreken over de site voor ideeën uitleggen en afwisselen .
 Hier er zijn paar uitgangspunten benomen:
-Weekly nerd Articles : 
+****Weekly nerd Articles : 
 de Weekly Nerd: Workshops, praatjes en lezingen van bedrijven en designers over het vakgebied. Dus  Studenten van de minor Web Design & Development schrijven voor het
 vak Weekly Nerd drie artikelen over een relevant onderwerp. Bijvoorbeeld
 een onderzoek naar een techniek, een tutorial of een (technische) analyse

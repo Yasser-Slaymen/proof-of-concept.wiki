@@ -8,7 +8,7 @@ Hier heb ik na huisstijl van FDND gekeken. Ik heb  ideeën gebouwd hoe zal ik de
 *![](https://github.com/Yasser-Slaymen/proof-of-concept/blob/main/wiki/Screenshot%20(42).png)
 *![](https://github.com/Yasser-Slaymen/proof-of-concept/blob/main/wiki/Screenshot%20(43).png?raw=true)
 
-### twede versie:
+### twede versie:toepassen doormiddel Figma
 Ik bedacht om  het zou beter ervaring  voor users als ze kunnen in dezelfde pagina  het artikelen kunnen zien en lezen dan hoef ze niet  om lang tijd besteden om te naar ander pagina gaan. Bovendien sparen ze data.
 ![2](https://raw.githubusercontent.com/Yasser-Slaymen/proof-of-concept/main/wiki/Blog.png)
 

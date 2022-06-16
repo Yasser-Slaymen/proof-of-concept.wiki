@@ -10,5 +10,11 @@ Hier heb ik na huisstijl van FDND gekeken. Ik heb  ideeën gebouwd hoe zal ik de
 
 ### twede versie:toepassen doormiddel Figma
 Ik bedacht om  het zou beter ervaring  voor users als ze kunnen in dezelfde pagina  het artikelen kunnen zien en lezen dan hoef ze niet  om lang tijd besteden om te naar ander pagina gaan. Bovendien sparen ze data.
+ Dus ik heb  design gemaakt waarop hij bestaat uit  twee onderdelen . Eerste deel  waar  de content van de artikelen weer geven . dit onderdeel  bevatten de naam van author  en  image en de text in deze 50. Ander onderdee  Aside hier de andere artikelen laat zien als kortom  daar kun je scrolling en click op de kleine  artikel dan  meteen upload in deel content
+
+
+Na ik een Figma versie gemaakt heb ik met Charley contact opgenomen om feedback sisse te geven. Waarop er zijn paar tips om het huisstijl te voldoen zoals meet icons gebruiken en ook interface elementen gebruiken
+
+
 ![2](https://raw.githubusercontent.com/Yasser-Slaymen/proof-of-concept/main/wiki/Blog.png)
 

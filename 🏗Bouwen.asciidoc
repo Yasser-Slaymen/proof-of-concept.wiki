@@ -1,5 +1,16 @@
-### Ik heb van basis begonnen met bouwen :
+## Ik heb van basis begonnen met bouwen :
 Eerste  heb ik  de MoScoW  must have om te implementeren 
+### - **Must have**, functionaliteiten die absoluut essentieel zijn
+    - UI-Stack
+    - articles
+    - ui events
+    - wep-app chate
+    - progressive enhancement
+    - Icon
+    - Prevent empty messages
+    - Styling
+    - Wiki
+    - Readme
 Waarop heb ik de huisstijl van FDND toepassen , met kleuren ,  layout ,contrast  ,typografie en formulieren.
 Ik heb html bestand gezeten en css ook 
 Na maak ik html en css , heb ik direct  met styling en graphic design oplossen. Daarna start ik met functionaliteit maken .   

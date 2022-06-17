@@ -1,6 +1,6 @@
 ## Ik heb van basis begonnen met bouwen :
 Eerste  heb ik  de MoScoW  must have om te implementeren 
-### - **Must have**, 
+ 
 * functionaliteiten die absoluut essentieel zijn
   *   - UI-Stack
    *  - articles

@@ -16,3 +16,31 @@ Hier  Koop gebruik  website  [Medium](https://medium.com/) als voorbeeld , op di
 Hier bespreken we waar zal de data (het artikelen ) opslaan worden. Het zal aan API opslaan of in gethub of  json bestand .aangezien inladen van artikelen op API nodig om API te maken en json gebruiken misschien handiger. We hebben hierover bespreken. Ook gebruiken de schets om ideeën in kaart brengen. De schets hieronder
 
 *![1](https://github.com/Yasser-Slaymen/proof-of-concept/blob/main/wiki/WhatsApp%20Image%202022-06-14%20at%204.45.02%20PM.jpeg)
+
+## MoScow
+
+ **Must have**, functionaliteiten die absoluut essentieel zijn
+    - UI-Stack
+    - articles
+    - ui events
+    - wep-app chate
+    - progressive enhancement
+    - Icon
+    - Prevent empty messages
+    - Styling
+    - Wiki
+    - Readme
+- **Should have**, functionaliteiten die nodig zijn volgens de opdrachtgever `MVP!`
+    - Op een landingspagina
+    - **Performance**
+    - **Responsive images**
+    - **Toegankelijkheid**
+- **Could have,** functionaliteiten die tog zijn als we wat tijd over hebben `Cherry on top`
+    - N.V.T.
+- **Want to have**, but will not happen this sprint, doen we niet maar is het noteren waard
+    - **Login**
+    - **Username**
+    - **Join the Chat**
+    - **Message**
+    - **Tijd**
+    - Messages on separate lines

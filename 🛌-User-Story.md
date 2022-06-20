@@ -1,0 +1,1 @@
+### Er zijn twee soorten gebruikers, de eerste sectie zijn degenen die naar informatie zoeken en artikelen lezen, en de tweede sectie zijn de schrijvers van artikelen en onderzoek, die de site gebruiken om hun artikelen en onderzoek te publiceren

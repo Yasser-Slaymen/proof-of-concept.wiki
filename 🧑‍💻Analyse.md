@@ -13,7 +13,8 @@ zo krijgen ze een goed beeld van het vakgebied  en ook de studenten krijgen cont
 Hier  Koop gebruik  website  [Medium](https://medium.com/) als voorbeeld , op dit site hij laat zien waar de studenten zijn articles publiceren op dit moment  en ik gebruik dit site voor inspiratie.Ik laat hem zien ook  website [Blog Mrs Spacecadet](https://www.mrsspacecadet.com/blog).ik gebruik dit site voor analyseren de Blog format  wat moet er staan.                                                                                                                         
 
 * **Database**:
-Hier bespreken we waar zal de data (het artikelen ) opslaan worden. Het zal aan API opslaan of in gethub of  json bestand .aangezien inladen van artikelen op API nodig om API te maken en json gebruiken misschien handiger. We hebben hierover bespreken. Ook gebruiken de schets om ideeën in kaart brengen. De schets hieronder
+Hier bespreken we waar zal de data (het artikelen ) opslaan worden. Het zal aan API opslaan of in gethub of  json bestand .aangezien inladen van artikelen op API nodig om API te maken en json gebruiken misschien handiger. We hebben hierover bespreken. Ook gebruiken de schets om ideeën in kaart brengen. De schets hieronder.
+* **Markdown**
 
 *![1](https://github.com/Yasser-Slaymen/proof-of-concept/blob/main/wiki/WhatsApp%20Image%202022-06-14%20at%204.45.02%20PM.jpeg)
 

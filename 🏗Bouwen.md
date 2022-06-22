@@ -15,8 +15,13 @@ Waarop heb ik de huisstijl van FDND toepassen , met kleuren ,  layout ,contrast 
 Ik heb html bestand gezeten en css ook 
 Na maak ik html en css , heb ik direct  met styling en graphic design oplossen. Daarna start ik met functionaliteit maken .
 ## home en article pages:
-Ik heb site met  drie parte pages  eerste page: home page bestaat uit  header  waar de logo en  knop die leidt naar writing page daar kan je  nieuwe artikel schrijven en  publiceren. Ook staat in home page alle artikelen die al de authors gepubliceerd: hier gebruik ik ID om specific  artikel te kiezen hieronder code voorbeeld :
-+<% s.forEach(smartzone) => {%>
+Ik heb site met  drie parte pages  eerste page: home page bestaat uit  header  waar de logo en  knop die leidt naar writing page daar kan je  nieuwe artikel schrijven en  publiceren. Ook staat in home page alle artikelen die al de authors gepubliceerd: hier gebruik ik ID om specific  artikel te kiezen hieronder code voorbeeld 
+* 
+`
+
+
+<% s.forEach(smartzone) => {%>
+
                     <a href="/article/<%- smartzone.smartzoneId %>">
                         <article class="aside-content" >
                                     <h6 ><%- smartzone.name %></h6>
@@ -26,7 +31,9 @@ Ik heb site met  drie parte pages  eerste page: home page bestaat uit  header  w
                                     </p>
                         </article>
                     </a>
-                <% }) %>+
+                <% }) %>
+
+`
  
 
 Dit in home page . En ook heb ik in routes individueel router voor  specific artikelen weergeven zoals je zien in de  code hieronder :

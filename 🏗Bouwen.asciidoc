@@ -5,7 +5,6 @@ Eerste  heb ik  de MoScoW  must have om te implementeren
   *   - UI-Stack
    *  - articles
    *  - ui events
-    * - wep-app chate
     * - progressive enhancement
     * - Icon
    *  - Prevent empty messages

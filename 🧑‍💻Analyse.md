@@ -14,8 +14,8 @@ Hier  Koop gebruik  website  [Medium](https://medium.com/) als voorbeeld , op di
 
 * **Database**:
 Hier bespreken we waar zal de data (het artikelen ) opslaan worden. Het zal aan API opslaan of in gethub of  json bestand .aangezien inladen van artikelen op API nodig om API te maken en json gebruiken misschien handiger. We hebben hierover bespreken. Ook gebruiken de schets om ideeën in kaart brengen. De schets hieronder.
-* **Markdown**
-
+* **Markdown**  
+ is slechts een manier om functionaliteit te bieden boven platte tekst. Bijvoorbeeld: opmaak, links, afbeeldingen, etc. Toon activiteit op dit bericht. Markup is een algemene term voor inhoudsopmaak - zoals HTML - maar markdown is een bibliotheek die HTML-opmaak genereert.23 aug 2008
 *![1](https://github.com/Yasser-Slaymen/proof-of-concept/blob/main/wiki/WhatsApp%20Image%202022-06-14%20at%204.45.02%20PM.jpeg)
 
 ## MoScow

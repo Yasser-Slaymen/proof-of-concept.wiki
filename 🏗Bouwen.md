@@ -37,7 +37,7 @@ Ik heb site met  drie parte pages  eerste page: home page bestaat uit  header  w
  
 
 Dit in home page . En ook heb ik in routes individueel router voor  specific artikelen weergeven zoals je zien in de  code hieronder :
-router.get('/article/:postId', (request, response) => {
+* `router.get('/article/:postId', (request, response) => {
     fetchJson(`${BasUrl}/${request.params.postId}`).then((jsonData) => {
       // console.log(jsonData)
       response.render('pages/article', {
@@ -56,5 +56,5 @@ async function fetchJson(url, postData = {}) {
  
 module.exports = router
 
-
+`
   

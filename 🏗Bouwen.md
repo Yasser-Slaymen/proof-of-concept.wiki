@@ -59,7 +59,11 @@ module.exports = router
 `
 ### UI stack
 * Ik heb  preloader maken waar hij als de internet traag zijn dan hij schijnt  op dit manier de gebruiker op hoogte blijven en weten wat is er . code voorbeeld : 
-`.spinner-wrapper{
+
+
+`
+
+.spinner-wrapper{
     position: absolute;
     top: 0;
     left:0;
@@ -120,6 +124,8 @@ module.exports = router
 
 .loader{
     display: none;
-}`
+}
+
+`
 
   

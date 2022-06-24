@@ -132,5 +132,7 @@ window.addEventListener("load", ()=> {
         const spinnerWrapper = document.querySelector(".spinner-wrapper")
         spinnerWrapper.classList.add("loader");
     })`
+* Ik heb ook  javascript module toegepast om code te splitsen 
+`import * as loading from '../js/loading.js'`  
 
   

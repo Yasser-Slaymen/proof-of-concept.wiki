@@ -57,4 +57,75 @@ async function fetchJson(url, postData = {}) {
 module.exports = router
 
 `
+### UI stack
+* Ik heb  preloader maken waar hij als de internet traag zijn dan hij schijnt  op dit manier de gebruiker op hoogte blijven en weten wat is er . code voorbeeld : 
+`.spinner-wrapper{
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 71vw;
+    height: 100vh;
+    margin: 0;
+    background-color: black;
+    z-index: 9999;
+}
+.loding_spinner{
+    width: 100px;
+    height: 100px;
+    border-width: 4px;
+    border-color: #fff;
+    border-style: solid dotted solid dotted;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin-top: -50px;
+    margin-left: -50px;
+    z-index: 99999;
+    animation: rotate-rig 1s linear infinite;
+}
+.loding_spinner::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    border-width: 4px;
+    border-color: #009688;
+    border-style: solid dotted solid dotted;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: rotate-left 1s infinite;
+
+}
+@keyframes rotate-rig {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(1turn);
+    }
+}
+@keyframes rotate-left {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(-1turn);
+    }
+}
+
+.loader{
+    display: none;
+}
+* javascript code
+window.addEventListener("load", ()=> {
+        const spinnerWrapper = document.querySelector(".spinner-wrapper")
+        spinnerWrapper.classList.add("loader");
+    })
+`
+
   

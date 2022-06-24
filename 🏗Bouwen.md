@@ -120,12 +120,6 @@ module.exports = router
 
 .loader{
     display: none;
-}
-* javascript code
-window.addEventListener("load", ()=> {
-        const spinnerWrapper = document.querySelector(".spinner-wrapper")
-        spinnerWrapper.classList.add("loader");
-    })
-`
+}`
 
   

@@ -14,7 +14,7 @@ Na ik een Figma versie gemaakt heb ik met Charley contact opgenomen om feedback 
 ![2](https://raw.githubusercontent.com/Yasser-Slaymen/proof-of-concept/main/wiki/Blog.png)
 
 
-### Eerste versie:
+### snel schtsen voor idee verkennen :
 Hier heb ik na huisstijl van FDND gekeken. Ik heb  ideeën gebouwd hoe zal ik de website uitvoeren. Ik moet houden aan de kleuren en  ook ik denken aan zoekveld te maken  daar de gebruiker kunnen zoeken de artikelen , alle artikelen weergeven in `een pagina. 
 Hier heb ik na huisstijl van FDND gekeken. Ik heb  ideeën gebouwd hoe zal ik de website uitvoeren. Ik moet houden aan de kleuren en  ook ik denken aan zoekveld te maken  daar de gebruiker kunnen zoeken de artikelen , alle artikelen weergeven in `een pagina  daarna kunnen de artikel in apart pagin lezen.  Een ook heb ik een css versie gemaakt om te zien, hoe ze ziet eruit  in browser.    
 * ![1](https://github.com/Yasser-Slaymen/proof-of-concept/blob/main/wiki/WhatsApp%20Image%202022-06-14%20at%204.45.02%20PM%20(1).jpeg)
